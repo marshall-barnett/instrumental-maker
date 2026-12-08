@@ -11,9 +11,10 @@ def extract_audio(url):
 }
 
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-        error_code = ydl.download([url])
+     error_code = ydl.download([url])
 
 
+extract_audio("https://www.youtube.com/watch?v=fk1bxHi6iSI")
 
 
 
